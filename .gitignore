@@ -1,0 +1,34 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+.env
+media/
+staticfiles/
+
+# IDE
+.idea/
+.vscode/
+
+# Gradle / Java
+.gradle/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+.venv/
+/.venv_broken_backup/
+/frontend/
+/.claude/
+/.safety/
+/ckeditor_uploader/
+# Local artifacts
+*.zip
+/tz.docx
+/tz_extracted.txt
+/et --hard 62286d4
